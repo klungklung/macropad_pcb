@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-13062022-063990";"";
+"REFERENCE";"PEC11R-4215F-S0012";"";
+"TraceParts.PartTitle";"Encoder 15mm Shaft w/Switch 12 pulses";"";
+"TraceParts.InstanceId";"90-13062022-0639902N3XX9WWY2MK673V115V3T3RA";"";
+"SUPPLIER";"BOURNS";"";
+"DESIGN";"Encoder 15mm Shaft w/Switch 12 pulses";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.3";"";
